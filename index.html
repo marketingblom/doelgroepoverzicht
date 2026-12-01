@@ -24,7 +24,7 @@ window.BLOM_STANDALONE = true;
 (function () {
   const API = window.BLOM_API;
   const KEY = "blom-doelgroep-code";
-  const SB = { url: "https://vvvsvgtmslsjegbxppjf.supabase.co", key: "sb_publishable_NG__lC-SYFruk6q0KO3vsw_adHP5mLa", domein: "@blominterieurs.nl" };
+  const SB = { url: "https://niet-gekoppeld.invalid", key: "niet-gekoppeld", domein: "@blominterieurs.nl" };
   const START = "https://blominterieurs.github.io/";
   const sb = window.supabase ? window.supabase.createClient(SB.url, SB.key, { auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true } }) : null;
   const isBlom = u => !!(u && u.email && u.email.toLowerCase().endsWith(SB.domein));

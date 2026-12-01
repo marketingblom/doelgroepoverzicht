@@ -44,8 +44,8 @@ function who_(code) {
 
 /* Inloggen met het Blom-account (Supabase, dezelfde inlog als de startpagina en de Collectiekeuze).
    Het script vraagt Supabase bij wie het inlogtoken hoort en zoekt dat e-mailadres op in kolom E (E-mail) van Toegang. */
-const SUPABASE_URL = 'https://vvvsvgtmslsjegbxppjf.supabase.co';
-const SUPABASE_KEY = 'sb_publishable_NG__lC-SYFruk6q0KO3vsw_adHP5mLa'; // openbare sleutel
+const SUPABASE_URL = 'https://niet-gekoppeld.invalid';
+const SUPABASE_KEY = 'niet-gekoppeld'; // openbare sleutel
 const DOMEIN = '@blominterieurs.nl';
 
 function emailVanToken_(token) {
